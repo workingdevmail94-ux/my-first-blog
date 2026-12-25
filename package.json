@@ -1,0 +1,8 @@
+{
+  "name": "my-first-blog",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun src/index.ts"
+  }
+}
