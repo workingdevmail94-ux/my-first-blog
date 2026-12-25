@@ -4,10 +4,11 @@
   "type": "module",
   "scripts": {
     "start": "bun src/index.ts",
-    "typecheck": "tsc",
     "format": "oxfmt",
     "format:check": "oxfmt --check",
-    "lint": "oxlint"
+    "lint": "oxlint",
+    "typecheck": "tsc",
+    "check": "bun run format:check && bun run lint && bun run typecheck"
   },
   "devDependencies": {
     "@types/bun": "1.5.0",
